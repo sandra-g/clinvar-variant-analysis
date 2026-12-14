@@ -1,65 +1,56 @@
-# Exploración comparativa de variantes genéticas en NAGLU, HEXA y GAA usando ClinVar
+# Comparative Exploration of Genetic Variants in NAGLU, HEXA, and GAA Using ClinVar
 
-## Descripción
+## Description
+Introductory project on bioinformatics data analysis using Python and pandas.
 
-Proyecto introductorio de análisis de datos bioinformáticos utilizando Python y pandas.
+The genetic variant records of three genes (NAGLU, HEXA, and GAA) obtained from ClinVar are explored and compared to identify patterns in variant types and their germline clinical classifications.
 
-Se exploran y comparan los registros de variantes genéticas de tres genes (NAGLU, HEXA y GAA) obtenidos de ClinVar, con el objetivo de identificar patrones en los tipos de variantes y sus clasificaciones clínicas germinales.
+## Objectives
+- Explore the distribution of variant types in the three genes.
+- Analyze the recorded germline clinical classifications.
+- Compare the classifications between SNVs, deletions, and duplications.
+- Represent the results visually using graphs.
 
-## Objetivos
-
-- Explorar la distribución de los tipos de variantes en los tres genes.
-- Analizar las clasificaciones clínicas germinales registradas.
-- Comparar las clasificaciones entre SNV, deleciones y duplicaciones.
-- Representar visualmente los resultados mediante gráficos.
-
-## Herramientas utilizadas
-
+## Used Tools
 - Python
 - pandas
 - Matplotlib
 - Jupyter Notebook
 
-## Fuente de datos
+## Data Source
+The data were obtained from [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), a public database that compiles information on genetic variants and their clinical interpretations.
 
-Los datos fueron obtenidos de [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), una base de datos pública que recopila información sobre variantes genéticas y sus interpretaciones clínicas.
+## Methodology
+1. Loading of TSV files corresponding to each gene.
+2. Initial exploration of the datasets.
+3. Review and selection of relevant columns.
+4. Analysis of the distribution of variant types.
+5. Analysis of germline classifications.
+6. Comparison of classifications according to variant type.
+7. Visualization and interpretation of results.
 
-## Metodología
+## Main results
+- SNVs, deletions, and duplications represent more than 96% of the records for each gene.
+- Deletions show the highest proportion of pathogenic or probably pathogenic classifications in all three genes.
+- SNVs show considerably lower proportions in this group.
+- Similar patterns are observed among the genes, although there are differences in their percentages.
 
-1. Carga de los archivos TSV correspondientes a cada gen.
-2. Exploración inicial de los conjuntos de datos.
-3. Revisión y selección de las columnas relevantes.
-4. Análisis de la distribución de tipos de variantes.
-5. Análisis de las clasificaciones germinales.
-6. Comparación de las clasificaciones según el tipo de variante.
-7. Visualización e interpretación de resultados.
+## Limitations
+The analysis is descriptive and is based on the records available in ClinVar at the time of download. The classifications correspond to the interpretations recorded in that database and do not constitute an independent clinical evaluation.
 
-## Principales resultados
-
-- Las SNV, deleciones y duplicaciones representan más del 96 % de los registros de cada gen.
-- Las deleciones presentan la mayor proporción de clasificaciones patogénicas o probablemente patogénicas en los tres genes.
-- Las SNV presentan proporciones considerablemente menores en esta agrupación.
-- Se observan patrones similares entre los genes, aunque existen diferencias en sus porcentajes.
-
-## Limitaciones
-
-El análisis es descriptivo y se basa en los registros disponibles en ClinVar al momento de la descarga. Las clasificaciones corresponden a las interpretaciones registradas en dicha base de datos y no constituyen una evaluación clínica independiente.
-
-## Estructura del proyecto
+## Project structure
 
 ```text
 clinvar-variant-analysis/
 │
-├── data/
-│   └── (archivos TSV descargados de ClinVar)
+├── (TSV files from ClinVar)
 │
-├── clinvar_analysis.ipynb
+├── clinvar.ipynb
 │
 └── README.md
 ```
 
-Los archivos originales de datos no se incluyen en el repositorio. Para reproducir el análisis, deben descargarse desde ClinVar y colocarse en la ubicación correspondiente.
+The original data files are not included in the repository. To reproduce the analysis, they must be downloaded from ClinVar and placed in the appropriate location.
 
-## Objetivo de aprendizaje
-
-Este proyecto permitió practicar un flujo de trabajo de análisis de datos bioinformáticos: obtención, exploración, limpieza, análisis comparativo y visualización de datos genéticos.
+## Learning goal
+This project allowed for practice in a bioinformatics data analysis workflow: obtaining, exploring, cleaning, comparative analysis, and visualization of genetic data.
